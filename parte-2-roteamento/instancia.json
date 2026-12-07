@@ -1,0 +1,16 @@
+{
+  "deposito": 0,
+  "clientes": [1, 2, 3, 4],
+  "demandas": [0, 2, 4, 4, 5],
+  "veiculos": [
+    {"nome": "van", "capacidade": 6},
+    {"nome": "caminhão", "capacidade": 10}
+  ],
+  "distancias_km": [
+    [0, 2, 3, 4, 5],
+    [2, 0, 1, 6, 7],
+    [3, 1, 0, 7, 8],
+    [4, 6, 7, 0, 1],
+    [5, 7, 8, 1, 0]
+  ]
+}
