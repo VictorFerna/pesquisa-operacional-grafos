@@ -1,6 +1,6 @@
 # Pesquisa Operacional aplicada a grafos
 
-Trabalho acadêmico de Pesquisa Operacional do Centro Universitário de Brasília (CEUB). O projeto apresenta duas aplicações de **Programação Linear Inteira Binária (PLIB)** e verifica soluções pequenas por enumeração completa.
+Trabalho acadêmico de Pesquisa Operacional do Centro Universitário de Brasília (CEUB), de **Victor Alves Ribeiro Fernandes e Pedro Calderón Nunes**. O projeto apresenta duas aplicações de **Programação Linear Inteira Binária (PLIB)** e verifica soluções pequenas por enumeração completa.
 
 | Etapa | Decisão | Resultado |
 | --- | --- | --- |
@@ -21,12 +21,11 @@ Os scripts usam a biblioteca padrão. O primeiro reproduz a seleção de índice
 
 ## Materiais
 
-- [Artigo da Parte 1](docs/artigo-parte-1-neo4j.pdf) e [artigo da Parte 2](docs/artigo-parte-2-roteamento.pdf).
-- [Apresentação editável](docs/apresentacao.pptx) com resumo do experimento em Neo4j, formulação do roteamento e demonstração dos resultados.
-- [Autoria, fontes e escopo de reprodução](docs/README.md).
+- [Roteiro da apresentação](docs/apresentacao.md) com o conteúdo dos dez slides.
+- [Documentação](docs/README.md) com autoria, referências e escopo de reprodução.
 
 ## Autoria
 
-**Manutenção deste repositório e apresentação:** [Victor Alves Ribeiro Fernandes](https://github.com/VictorFerna).
+**Autores do projeto e da apresentação:** [Victor Alves Ribeiro Fernandes](https://github.com/VictorFerna) e Pedro Calderón Nunes.
 
-**Artigo da Parte 1:** Pedro Calderón Nunes e Victor Alves Ribeiro Fernandes. **Artigo e desenvolvimento da Parte 2:** Pedro Calderón Nunes.
+**Créditos dos artigos originais:** Victor Alves Ribeiro Fernandes e Pedro Calderón Nunes assinam o artigo da Parte 1. Pedro Calderón Nunes assina o artigo da Parte 2.
