@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Se usar este projeto como referência, cite o trabalho acadêmico e consulte a autoria de cada artigo no diretório docs."
+title: "Pesquisa Operacional aplicada a grafos"
+type: software
+authors:
+  - family-names: "Fernandes"
+    given-names: "Victor Alves Ribeiro"
+  - family-names: "Nunes"
+    given-names: "Pedro Calderón"
+repository-code: "https://github.com/VictorFerna/pesquisa-operacional-grafos"
