@@ -1,0 +1,10 @@
+{
+  "orcamento_mib": 6,
+  "teto_manutencao_ms": 500,
+  "beneficio_minimo_ms": 10000,
+  "indices": [
+    {"nome": "e-mail", "beneficio_ms": 24664.00, "espaco_mib": 3.6328, "manutencao_ms": 353.034},
+    {"nome": "idade", "beneficio_ms": 7522.45, "espaco_mib": 2.0859, "manutencao_ms": 78.346},
+    {"nome": "cidade", "beneficio_ms": 4775.31, "espaco_mib": 2.3203, "manutencao_ms": 226.589}
+  ]
+}
