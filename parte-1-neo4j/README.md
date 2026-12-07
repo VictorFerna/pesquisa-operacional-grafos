@@ -6,6 +6,10 @@ O estudo usa uma rede social sintética com 100.000 nós de usuários e 1.000.00
 
 Em uma condição com cache aquecido de 512 MiB, Q1 passou de 18,710 para 2,394 ms, Q2 de 14,511 para 1,899 ms e Q3 de 40,753 para 17,420 ms. Os tempos são medianas da comparação entre o cenário sem os índices candidatos e o cenário com os três. Os testes individuais usados para obter os coeficientes tiveram protocolos próprios.
 
+## Laboratório prático
+
+[Benchmark com e sem índices e tutorial de instalação](benchmark/README.md).
+
 ## Modelos e reprodução
 
 Cada índice tem uma variável $x_i$ igual a 1 se selecionado. O benefício de leitura é $\sum b_i x_i$, o espaço incremental é $\sum s_i x_i$ e a manutenção estimada é $\sum m_i x_i$.
